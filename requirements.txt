@@ -1,0 +1,16 @@
+# Core RL & Environment
+gymnasium>=0.29.0
+flappy-bird-gymnasium>=0.4.0
+stable-baselines3>=2.3.0
+torch>=2.1.0
+
+# Data, Plotting & Config
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+pyyaml>=6.0
+
+# Logging & Video Recording
+tensorboard>=2.14.0
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
