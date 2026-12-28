@@ -72,6 +72,22 @@ python -m pytest -q           # all tests should pass
 python baselines.py --check   # must say "OK: identical to the saved results"
 ```
 
+## DQN
+
+Open `notebooks/02_flappy_dqn.ipynb` in Colab and run the cells in order. Settings are in `configs/dqn.yaml`.
+
+- **Library:** Stable-Baselines3 DQN with a replay buffer and a target network
+- **Exploration:** random actions flap 10% of the time instead of 50% (`models/flap_exploration.py`)
+- **Tuning:** random search, 8 combinations x 300,000 steps, ranked on the last 3 evaluations
+
+| Setting | Values tried |
+|---|---|
+| Learning rate | 0.0001, 0.0003, 0.0005, 0.001 |
+| Discount factor | 0.95, 0.99, 0.995 |
+| Hidden layers | 64-64, 128-128, 256-256 |
+| Part of training spent reducing exploration | 0.1, 0.3, 0.5 |
+| Final exploration rate | 0.01, 0.05 |
+
 ## Train a model with the shared loop
 
 `train_run()` handles evaluation, checkpoints and resuming. You only supply the model:
