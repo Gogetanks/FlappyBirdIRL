@@ -1,0 +1,4 @@
+name,games,mean_pipes,median_pipes,std_pipes,min_pipes,max_pipes,pct_reached_cap,mean_frames
+random_50pct_flap,100,0.0,0.0,0.0,0,0,0.0,50.0
+random_10pct_flap,100,0.05,0.0,0.218,0,1,0.0,50.9
+rule,100,60.29,50.5,42.151,4,132,12.0,2316.7

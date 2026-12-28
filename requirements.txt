@@ -1,8 +1,9 @@
-# Core RL & Environment
-gymnasium>=0.29.0
-flappy-bird-gymnasium>=0.4.0
-stable-baselines3>=2.3.0
-torch>=2.1.0
+# Core RL & Environment (pinned: both models must use the same versions)
+gymnasium==1.4.0
+flappy-bird-gymnasium==0.4.0
+stable-baselines3==2.9.2
+# Not pinned, so Colab can keep its own copy. stable-baselines3 2.9.2 needs 2.8+
+torch>=2.8
 
 # Data, Plotting & Config
 numpy>=1.24.0
@@ -14,3 +15,6 @@ pyyaml>=6.0
 tensorboard>=2.14.0
 imageio>=2.31.0
 imageio-ffmpeg>=0.4.9
+
+# Tests
+pytest>=8.0
